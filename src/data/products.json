@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "rank": 1,
+    "category": "糖質・脂質カット",
+    "productName": "大人のカロリミット",
+    "brand": "FANCL（ファンケル）",
+    "manufacturer": "株式会社ファンケル",
+    "officialUrl": "https://www.fancl.co.jp/healthy/item/5889a/",
+    "price": {
+      "regularPrice": 2800,
+      "regularPriceNote": "30回分（税込）",
+      "subscriptionPrice": 2520,
+      "subscriptionNote": "定期便で約10%OFF",
+      "firstOrderDiscount": "初回10%OFF（定期便）"
+    },
+    "keyIngredients": [
+      "桑の葉イミノシュガー",
+      "キトサン",
+      "茶花サポニン",
+      "ブラックジンジャー由来ポリメトキシフラボン"
+    ],
+    "features": [
+      "機能性表示食品（届出番号：E864）",
+      "累計販売1億袋突破のロングセラー",
+      "食事の糖・脂肪の吸収を抑える",
+      "BMI高めの方の腹部脂肪を減らす機能"
+    ],
+    "rating": 4.8,
+    "reviewSummary": "リピート購入者多数。累計1億袋突破の定番人気商品。便通改善の声も。",
+    "subscriptionRestriction": "回数縛りなし。定期便解約は次回発送日前に手続き。",
+    "dosage": "1回3粒、食事の直前に摂取",
+    "certification": "機能性表示食品",
+    "pros": [
+      "累計1億袋突破の圧倒的な実績と信頼性",
+      "糖・脂肪の吸収抑制＋脂肪代謝促進のW機能",
+      "1日約93円のコスパの良さ"
+    ],
+    "cons": [
+      "即効性は期待できず継続が必要",
+      "食事前に飲む習慣づけが必要"
+    ]
+  },
+  {
+    "id": 2,
+    "rank": 2,
+    "category": "体脂肪・腸活",
+    "productName": "内脂サポート",
+    "brand": "FANCL（ファンケル）",
+    "manufacturer": "株式会社ファンケル",
+    "officialUrl": "https://www.fancl.co.jp/healthy/item/5388a/",
+    "price": {
+      "regularPrice": 3888,
+      "regularPriceNote": "30日分（税込）",
+      "subscriptionPrice": 3499,
+      "subscriptionNote": "定期便で約10〜15%OFF",
+      "firstOrderDiscount": "初回10%OFF（定期便）"
+    },
+    "keyIngredients": [
+      "ブラックジンジャー由来ポリメトキシフラボン",
+      "ビフィズス菌BB536",
+      "ビフィズス菌B-3",
+      "N-アセチルグルコサミン"
+    ],
+    "features": [
+      "機能性表示食品",
+      "腸内環境を良好にし体重・体脂肪を減らす機能",
+      "おなかの脂肪を減らす機能",
+      "腸活とダイエットを同時にアプローチ"
+    ],
+    "rating": 4.7,
+    "reviewSummary": "便通改善・お腹の脂肪減少に関する肯定的評価多数。効果には個人差あり。",
+    "subscriptionRestriction": "回数縛りなし。",
+    "dosage": "1日3粒、食事の前または食事中に摂取",
+    "certification": "機能性表示食品",
+    "pros": [
+      "腸活とダイエットを同時にケアできる",
+      "ビフィズス菌配合で腸内環境改善",
+      "1日3粒で手軽に続けやすい"
+    ],
+    "cons": [
+      "通常価格がやや高め",
+      "効果の実感に個人差がある"
+    ]
+  },
+  {
+    "id": 3,
+    "rank": 3,
+    "category": "糖質・脂質カット",
+    "productName": "メタバリア プレミアムEX",
+    "brand": "FUJIFILM（富士フイルム）",
+    "manufacturer": "富士フイルム株式会社",
+    "officialUrl": "https://h-jp.fujifilm.com/products/supplement/metabarrier/505050000004.html",
+    "price": {
+      "regularPrice": 6264,
+      "regularPriceNote": "30日分（税込）",
+      "subscriptionPrice": null,
+      "subscriptionNote": "定期購入で10〜15%OFF",
+      "firstOrderDiscount": "初回980円（公式サイト定期購入初回限定）"
+    },
+    "keyIngredients": [
+      "サラシノール",
+      "難消化性デキストリン",
+      "エピガロカテキンガレート",
+      "モノグルコシルルチン",
+      "フロロタンニン"
+    ],
+    "features": [
+      "機能性表示食品（届出番号：D677）",
+      "糖と脂肪の吸収を同時に抑える5種の機能性成分",
+      "BMI高めのおなかの脂肪・体重を減らす",
+      "腸内環境を整える"
+    ],
+    "rating": 4.6,
+    "reviewSummary": "便通改善・内臓脂肪減少の口コミあり。価格が高いという声も。",
+    "subscriptionRestriction": "回数縛りなし。初月解約OK。",
+    "dosage": "1日8粒（1回2粒×4回）、食事の前に摂取",
+    "certification": "機能性表示食品",
+    "pros": [
+      "5種の機能性成分で多角的にアプローチ",
+      "初回980円で気軽に試せる",
+      "富士フイルムの独自技術で高品質"
+    ],
+    "cons": [
+      "通常価格が6,264円と高価",
+      "1日8粒と飲む量が多い"
+    ]
+  },
+  {
+    "id": 4,
+    "rank": 4,
+    "category": "燃焼・温活",
+    "productName": "スリリンファイア",
+    "brand": "キラ★リズム（Kirarithm）",
+    "manufacturer": "株式会社キラリズム",
+    "officialUrl": "https://shop.kirarithm.com/lp?u=slf_zp_x1",
+    "price": {
+      "regularPrice": 5306,
+      "regularPriceNote": "1ヶ月分（税込）",
+      "subscriptionPrice": 3990,
+      "subscriptionNote": "定期購入2回目以降25%OFF",
+      "firstOrderDiscount": "初回500円（送料無料）"
+    },
+    "keyIngredients": [
+      "ブラックジンジャー由来ポリメトキシフラボン",
+      "アムラ由来エラグ酸",
+      "レッドジンジャー",
+      "唐辛子"
+    ],
+    "features": [
+      "機能性表示食品",
+      "お腹の脂肪・血流・体温の3つに同時アプローチ",
+      "着色料・香料・甘味料不使用",
+      "30日間全額返金保証付き"
+    ],
+    "rating": 4.5,
+    "reviewSummary": "体が温まった、お腹のハリが改善という口コミあり。効果が感じにくいという声も。",
+    "subscriptionRestriction": "回数縛りなし。いつでも解約・変更可能。",
+    "dosage": "1日3粒を目安に、活動開始前に摂取",
+    "certification": "機能性表示食品",
+    "pros": [
+      "初回500円で気軽にお試し可能",
+      "脂肪・血流・体温の3方向からアプローチ",
+      "30日間全額返金保証で安心"
+    ],
+    "cons": [
+      "通常価格が5,306円と高め",
+      "温活効果は体質による差が大きい"
+    ]
+  },
+  {
+    "id": 5,
+    "rank": 5,
+    "category": "葛の花イソフラボン",
+    "productName": "シボヘール",
+    "brand": "ハーブ健康本舗",
+    "manufacturer": "ダイエタリーライフ株式会社",
+    "officialUrl": "https://www.sukkiri-life.com/item/detail/1155/",
+    "price": {
+      "regularPrice": 3600,
+      "regularPriceNote": "30日分（税込）",
+      "subscriptionPrice": 3200,
+      "subscriptionNote": "定期購入で約11%OFF",
+      "firstOrderDiscount": null
+    },
+    "keyIngredients": [
+      "葛の花由来イソフラボン"
+    ],
+    "features": [
+      "機能性表示食品",
+      "体重・内臓脂肪・皮下脂肪・ウエスト周囲径を減らす",
+      "女性の体型悩みにアプローチ",
+      "シンプルな成分設計"
+    ],
+    "rating": 4.3,
+    "reviewSummary": "3ヶ月で体重減少の声あり。個人差あり。",
+    "subscriptionRestriction": "回数縛りなし。チャットで解約受付。",
+    "dosage": "1日4粒を目安に摂取",
+    "certification": "機能性表示食品",
+    "pros": [
+      "内臓脂肪＋皮下脂肪の両方にアプローチ",
+      "シンプルな成分で安心",
+      "定期購入でも回数縛りなし"
+    ],
+    "cons": [
+      "初回割引がない",
+      "効果実感に3ヶ月以上かかることが多い"
+    ]
+  },
+  {
+    "id": 6,
+    "rank": 6,
+    "category": "内臓脂肪",
+    "productName": "ナイシメンテGOLD",
+    "brand": "NaturePharma（ネイチャーファーマ）",
+    "manufacturer": "新日本ウェルネス株式会社",
+    "officialUrl": "https://shinnihonwellness.co.jp/",
+    "price": {
+      "regularPrice": 2180,
+      "regularPriceNote": "30日分（税込）",
+      "subscriptionPrice": 2071,
+      "subscriptionNote": "定期購入で5%OFF",
+      "firstOrderDiscount": "定期購入加入で初回から5%OFF"
+    },
+    "keyIngredients": [
+      "エラグ酸",
+      "L-カルニチン",
+      "α-リポ酸",
+      "サラシア",
+      "ギムネマ",
+      "白いんげん豆"
+    ],
+    "features": [
+      "機能性表示食品",
+      "体重・体脂肪・内臓脂肪・中性脂肪・ウエスト周囲径の5項目に作用",
+      "GMP認定工場で製造",
+      "1日2粒で手軽"
+    ],
+    "rating": 4.2,
+    "reviewSummary": "継続使用と運動の組み合わせで効果を実感する口コミあり。飲みやすさが高評価。",
+    "subscriptionRestriction": "スキップ・解約は次々回配送分から対応。",
+    "dosage": "1日2粒を目安に摂取",
+    "certification": "機能性表示食品",
+    "pros": [
+      "1日2粒で手軽に続けやすい",
+      "5項目に同時アプローチ",
+      "2,180円の手頃な価格"
+    ],
+    "cons": [
+      "初回割引が5%と控えめ",
+      "知名度が他社と比べて低い"
+    ]
+  },
+  {
+    "id": 7,
+    "rank": 7,
+    "category": "総合ダイエット",
+    "productName": "DHC ダイエットパワー",
+    "brand": "DHC",
+    "manufacturer": "株式会社DHC",
+    "officialUrl": "https://www.dhc.co.jp/goods/goodsdetail.jsp?gCode=2451",
+    "price": {
+      "regularPrice": 1674,
+      "regularPriceNote": "30日分（税込）",
+      "subscriptionPrice": 1377,
+      "subscriptionNote": "定期便で最大25%OFF",
+      "firstOrderDiscount": "定期便加入で初回から25%OFF"
+    },
+    "keyIngredients": [
+      "コレウス・フォルスコリー",
+      "L-カルニチン",
+      "α-リポ酸",
+      "白インゲン豆エキス",
+      "BCAA"
+    ],
+    "features": [
+      "人気成分10種を1粒に凝縮",
+      "食事サポート＋脂肪燃焼の両面からアプローチ",
+      "コスパが高く続けやすい",
+      "ドラッグストアで購入可能"
+    ],
+    "rating": 4.0,
+    "reviewSummary": "食欲減少・体重維持に役立つという口コミあり。効果を感じにくいという声も。",
+    "subscriptionRestriction": "定期便は2〜3ヶ月ごとの配送も選択可能。",
+    "dosage": "1日3粒を目安に摂取",
+    "certification": "栄養機能食品",
+    "pros": [
+      "1,674円と圧倒的コスパの良さ",
+      "10種の人気成分を1つに凝縮",
+      "ドラッグストアで気軽に買える"
+    ],
+    "cons": [
+      "機能性表示食品ではない",
+      "即効性は期待できない"
+    ]
+  },
+  {
+    "id": 8,
+    "rank": 8,
+    "category": "ダイエット飲料",
+    "productName": "サントリー 黒烏龍茶",
+    "brand": "サントリー",
+    "manufacturer": "サントリーホールディングス株式会社",
+    "officialUrl": "https://www.suntory.co.jp/softdrink/kuro-oolong/",
+    "price": {
+      "regularPrice": 163,
+      "regularPriceNote": "350ml（税込目安）",
+      "subscriptionPrice": null,
+      "subscriptionNote": "定期購入なし",
+      "firstOrderDiscount": null
+    },
+    "keyIngredients": [
+      "ウーロン茶重合ポリフェノール"
+    ],
+    "features": [
+      "特定保健用食品（トクホ）",
+      "脂肪の吸収を抑え体に脂肪がつきにくい",
+      "食後の血中中性脂肪の上昇を約20%抑制",
+      "カロリーゼロ"
+    ],
+    "rating": 3.9,
+    "reviewSummary": "食事の時に飲むことで体型維持に役立つ。長期愛用者多数。",
+    "subscriptionRestriction": "なし（都度購入）",
+    "dosage": "食事のたびに1回350mlを目安に摂取",
+    "certification": "特定保健用食品（トクホ）",
+    "pros": [
+      "国が認めたトクホで信頼性が高い",
+      "食事中に飲むだけの手軽さ",
+      "カロリーゼロで罪悪感なし"
+    ],
+    "cons": [
+      "サプリと比べると効果は穏やか",
+      "毎食飲むとコストがかさむ"
+    ]
+  },
+  {
+    "id": 9,
+    "rank": 9,
+    "category": "漢方",
+    "productName": "ツムラ漢方 防風通聖散",
+    "brand": "ツムラ漢方",
+    "manufacturer": "株式会社ツムラ",
+    "officialUrl": "https://www.tsumura.co.jp/brand/products/kampo/062.html",
+    "price": {
+      "regularPrice": 1518,
+      "regularPriceNote": "10日分（税込）",
+      "subscriptionPrice": null,
+      "subscriptionNote": "定期購入なし",
+      "firstOrderDiscount": null
+    },
+    "keyIngredients": [
+      "防風・麻黄・荊芥・連翹など18種の生薬エキス"
+    ],
+    "features": [
+      "第2類医薬品（漢方薬）",
+      "脂肪太りの方に適した漢方",
+      "発汗・利尿・便通の3つの排出ルート",
+      "ドラッグストアで購入可能"
+    ],
+    "rating": 3.8,
+    "reviewSummary": "便秘改善・3ヶ月で体重減少の口コミあり。体質に合わない場合も。",
+    "subscriptionRestriction": "定期購入制度なし。",
+    "dosage": "1日2〜3回、食前または食間に服用",
+    "certification": "第2類医薬品",
+    "pros": [
+      "医薬品として効能が認められている",
+      "便秘・むくみも同時に改善",
+      "ドラッグストアで手軽に購入可能"
+    ],
+    "cons": [
+      "体質に合わない場合がある",
+      "顆粒タイプで飲みにくいと感じる人も"
+    ]
+  },
+  {
+    "id": 10,
+    "rank": 10,
+    "category": "プロテインバー",
+    "productName": "1本満足バー プロテインチョコ",
+    "brand": "アサヒグループ食品",
+    "manufacturer": "アサヒグループ食品株式会社",
+    "officialUrl": "https://www.asahi-gf.co.jp/products/health/support-food/1pon-manzoku/protein/4946842526345.html",
+    "price": {
+      "regularPrice": 162,
+      "regularPriceNote": "1本（税込）",
+      "subscriptionPrice": null,
+      "subscriptionNote": "定期購入なし",
+      "firstOrderDiscount": null
+    },
+    "keyIngredients": [
+      "ホエイプロテイン（タンパク質16g）",
+      "EAA（必須アミノ酸）",
+      "マルチビタミン",
+      "食物繊維"
+    ],
+    "features": [
+      "タンパク質16g・EAA・マルチビタミン同時摂取",
+      "181kcalの低カロリー",
+      "全国コンビニで購入可能",
+      "間食・置き換えとして人気"
+    ],
+    "rating": 3.6,
+    "reviewSummary": "おいしくて続けやすい、コンビニで気軽に買えると高評価。甘みが強いという声も。",
+    "subscriptionRestriction": "なし（都度購入）",
+    "dosage": "1日1〜2本を目安に摂取",
+    "certification": "栄養補助食品",
+    "pros": [
+      "1本162円のコスパの良さ",
+      "コンビニで手軽に買える",
+      "チョコ味でおいしく続けやすい"
+    ],
+    "cons": [
+      "直接的なダイエット効果はない",
+      "甘みが強く好みが分かれる"
+    ]
+  },
+  {
+    "id": 11,
+    "rank": 11,
+    "category": "酵素・腸活",
+    "productName": "やさい酵素",
+    "brand": "ogaland（オーガランド）",
+    "manufacturer": "オーガランド株式会社",
+    "officialUrl": "https://ogaland.com/view/item/000000000007",
+    "price": {
+      "regularPrice": 1920,
+      "regularPriceNote": "約3ヶ月分（税込）",
+      "subscriptionPrice": null,
+      "subscriptionNote": "定期購入あり",
+      "firstOrderDiscount": null
+    },
+    "keyIngredients": [
+      "植物発酵エキス末（200種以上）",
+      "亜麻仁油",
+      "えごま油",
+      "酵母菌・酢酸菌・乳酸菌"
+    ],
+    "features": [
+      "200種以上の植物原料を使用",
+      "48℃以下で熟成発酵",
+      "3ヶ月分1,920円の高コスパ",
+      "1日1〜2粒で続けやすい"
+    ],
+    "rating": 3.4,
+    "reviewSummary": "目覚めが良くなった、お通じが改善したという口コミ多数。",
+    "subscriptionRestriction": "定期購入あり。",
+    "dosage": "1日1〜2粒を目安に摂取",
+    "certification": "栄養補助食品",
+    "pros": [
+      "3ヶ月分1,920円の圧倒的コスパ",
+      "200種以上の植物原料で栄養豊富",
+      "1日1〜2粒で続けやすい"
+    ],
+    "cons": [
+      "機能性表示食品ではない",
+      "ダイエット効果のエビデンスが弱い"
+    ]
+  },
+  {
+    "id": 12,
+    "rank": 12,
+    "category": "酵素・燃焼系",
+    "productName": "酵水素328選 生サプリメント燃",
+    "brand": "酵水素328選",
+    "manufacturer": "酵水素328選",
+    "officialUrl": "https://wellness.sokuyaku.jp/product/detail/656",
+    "price": {
+      "regularPrice": null,
+      "regularPriceNote": "通常価格非公開",
+      "subscriptionPrice": null,
+      "subscriptionNote": "定期購入あり",
+      "firstOrderDiscount": "初回78%OFF・980円"
+    },
+    "keyIngredients": [
+      "328種類の植物発酵エキス",
+      "黒胡椒エキス",
+      "ビタミンB群",
+      "カプサイシン",
+      "黒生姜"
+    ],
+    "features": [
+      "328種類の植物を発酵・熟成",
+      "エネルギー消費アップ・脂肪燃焼サポート",
+      "テレビCMで知名度が高い",
+      "生酵素配合"
+    ],
+    "rating": 3.2,
+    "reviewSummary": "3週間で2kg減という口コミあり。1ヶ月使用で変化なしという声も。",
+    "subscriptionRestriction": "定期購入あり（詳細は公式サイト要確認）",
+    "dosage": "1日3〜6粒を目安に摂取",
+    "certification": "栄養補助食品",
+    "pros": [
+      "初回980円で気軽に試せる",
+      "328種類の豊富な植物原料",
+      "テレビCMで知名度が高く安心感"
+    ],
+    "cons": [
+      "通常価格が非公開で不透明",
+      "ダイエット効果のエビデンスが弱い"
+    ]
+  }
+]
