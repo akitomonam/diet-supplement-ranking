@@ -45,7 +45,26 @@ export default function RootLayout({
       lang="ja"
       className={`${notoSerifJp.variable} ${notoSansJp.variable} ${cormorant.variable}`}
     >
-      <body className="font-sans antialiased">{children}</body>
+      <body className="font-sans antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebPage",
+              name: "ダイエットサプリおすすめランキング2026",
+              description:
+                "20〜30代女性におすすめのダイエットサプリを厳選比較。機能性表示食品を中心に12商品を徹底調査。",
+              dateModified: "2026-06-06",
+              publisher: {
+                "@type": "Organization",
+                name: "ダイエットサプリランキング編集部",
+              },
+            }),
+          }}
+        />
+        {children}
+      </body>
     </html>
   );
 }
