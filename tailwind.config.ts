@@ -9,26 +9,56 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        cream: "#FDF8F3",
-        "warm-white": "#FEFCFA",
-        charcoal: "#2D2A26",
-        "warm-gray": "#6B6560",
-        terracotta: "#C4704B",
-        "terracotta-deep": "#A85A38",
-        "dark-green": "#2E4A3E",
-        gold: "#D4A853",
-        silver: "#A8A8A8",
-        bronze: "#CD7F32",
-        sage: "#7A9E7E",
+        // === Modern Clinical Wellness palette ===
+        // New semantic tokens
+        coral: "#FF4D6D",
+        "coral-deep": "#E63757",
+        "coral-soft": "#FFE3E9",
+        mint: "#2BC4A4",
+        "mint-deep": "#1FA98C",
+        "mint-soft": "#DCF6EF",
+        ink: "#161A32",
+        "ink-soft": "#3A3F5C",
+        cloud: "#F7F6FB",
+        "cloud-deep": "#EFEEF7",
+        lilac: "#EEE9FF",
+
+        // Legacy token names remapped to the new palette so existing
+        // class references shift to the new look automatically.
+        cream: "#F7F6FB",
+        "warm-white": "#FFFFFF",
+        charcoal: "#161A32",
+        "warm-gray": "#6B6B7B",
+        terracotta: "#FF4D6D",
+        "terracotta-deep": "#E63757",
+        "dark-green": "#161A32",
+        gold: "#F5B731",
+        silver: "#B8C0CC",
+        bronze: "#D08B4F",
+        sage: "#2BC4A4",
       },
       fontFamily: {
-        serif: ["var(--font-noto-serif-jp)", "serif"],
+        // Sora drives the modern geometric headings; Noto keeps JP legibility.
+        serif: ["var(--font-sora)", "var(--font-noto-sans-jp)", "sans-serif"],
         sans: ["var(--font-noto-sans-jp)", "sans-serif"],
-        accent: ["var(--font-cormorant)", "serif"],
+        display: ["var(--font-sora)", "var(--font-noto-sans-jp)", "sans-serif"],
+        accent: ["var(--font-sora)", "sans-serif"],
+      },
+      boxShadow: {
+        soft: "0 10px 30px rgba(22, 26, 50, 0.05)",
+        float: "0 20px 45px rgba(255, 77, 109, 0.18)",
+        glass: "0 8px 32px rgba(22, 26, 50, 0.08)",
+      },
+      backgroundImage: {
+        "coral-glow":
+          "radial-gradient(circle at 30% 30%, rgba(255,77,109,0.18), transparent 60%)",
+        "mint-glow":
+          "radial-gradient(circle at 70% 40%, rgba(43,196,164,0.16), transparent 60%)",
       },
       animation: {
         "fade-in-up": "fadeInUp 0.6s ease-out forwards",
-        shimmer: "shimmer 2s ease-in-out infinite",
+        shimmer: "shimmer 2.4s ease-in-out infinite",
+        float: "float 6s ease-in-out infinite",
       },
       keyframes: {
         fadeInUp: {
@@ -37,7 +67,11 @@ const config: Config = {
         },
         shimmer: {
           "0%, 100%": { opacity: "1" },
-          "50%": { opacity: "0.7" },
+          "50%": { opacity: "0.78" },
+        },
+        float: {
+          "0%, 100%": { transform: "translateY(0)" },
+          "50%": { transform: "translateY(-14px)" },
         },
       },
     },

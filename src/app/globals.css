@@ -8,34 +8,59 @@
   }
 
   body {
-    @apply bg-cream text-charcoal;
+    @apply bg-white text-ink;
   }
 
   ::selection {
-    @apply bg-terracotta/20 text-charcoal;
+    @apply bg-coral/20 text-ink;
   }
 }
 
 @layer components {
   .section-container {
-    @apply mx-auto max-w-[1200px] px-5 md:px-8;
+    @apply mx-auto max-w-[1280px] px-5 md:px-10;
   }
 
+  /* Pill-shaped coral CTA with a soft glowing lift */
   .cta-button {
-    @apply inline-block rounded-full bg-terracotta px-8 py-3.5 font-sans text-sm font-bold tracking-wide text-white transition-all duration-300 hover:bg-terracotta-deep hover:scale-[1.03] hover:shadow-lg active:scale-[0.98];
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-coral px-8 py-3.5 font-display text-sm font-bold tracking-wide text-white shadow-float transition-all duration-300 hover:bg-coral-deep hover:-translate-y-0.5 hover:shadow-[0_24px_50px_rgba(255,77,109,0.28)] active:translate-y-0 active:scale-[0.98];
+  }
+
+  /* Secondary ghost CTA */
+  .cta-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-mint/40 bg-mint-soft/60 px-7 py-3.5 font-display text-sm font-bold tracking-wide text-mint-deep transition-all duration-300 hover:bg-mint-soft hover:-translate-y-0.5 active:translate-y-0;
   }
 
   .section-heading {
-    @apply font-serif text-2xl md:text-3xl font-bold text-dark-green mb-2;
+    @apply font-display text-3xl md:text-4xl font-extrabold tracking-tight text-ink mb-2;
   }
 
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full bg-coral-soft px-4 py-1.5 font-display text-xs font-bold uppercase tracking-[0.18em] text-coral-deep;
+  }
+
+  /* Hyper-rounded glass card with diffused ambient shadow */
   .card {
-    @apply rounded-2xl bg-white shadow-sm border border-stone-100 overflow-hidden transition-shadow duration-300 hover:shadow-md;
+    @apply rounded-3xl bg-white shadow-soft border border-cloud-deep overflow-hidden transition-all duration-300 hover:-translate-y-0.5 hover:shadow-glass;
+  }
+
+  /* Translucent glass surface */
+  .glass {
+    @apply rounded-3xl border border-white/60 bg-white/70 shadow-glass backdrop-blur-xl;
+  }
+
+  /* Pill badges */
+  .pill-mint {
+    @apply inline-flex items-center rounded-full bg-mint-soft px-3 py-1 text-[11px] font-semibold text-mint-deep;
+  }
+
+  .pill-coral {
+    @apply inline-flex items-center rounded-full bg-coral-soft px-3 py-1 text-[11px] font-semibold text-coral-deep;
   }
 }
 
-/* Noise texture overlay for hero */
-.noise-overlay {
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
-  background-repeat: repeat;
+/* Soft pastel blob used behind hero/section glassmorphism */
+.blob {
+  filter: blur(60px);
+  border-radius: 9999px;
 }

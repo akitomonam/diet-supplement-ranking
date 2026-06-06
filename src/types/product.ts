@@ -24,4 +24,8 @@ export interface Product {
   certification: string;
   pros: string[];
   cons: string[];
+  /** 楽天商品検索APIから取得した商品画像URL（楽天アフィリエイト経由） */
+  image?: string;
+  /** 楽天アフィリエイトの商品リンク（任意） */
+  affiliateUrl?: string;
 }

@@ -1,13 +1,6 @@
 import type { Metadata } from "next";
-import { Noto_Serif_JP, Noto_Sans_JP, Cormorant_Garamond } from "next/font/google";
+import { Noto_Sans_JP, Sora } from "next/font/google";
 import "./globals.css";
-
-const notoSerifJp = Noto_Serif_JP({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  variable: "--font-noto-serif-jp",
-  display: "swap",
-});
 
 const notoSansJp = Noto_Sans_JP({
   subsets: ["latin"],
@@ -16,10 +9,10 @@ const notoSansJp = Noto_Sans_JP({
   display: "swap",
 });
 
-const cormorant = Cormorant_Garamond({
+const sora = Sora({
   subsets: ["latin"],
-  weight: ["400", "600", "700"],
-  variable: "--font-cormorant",
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-sora",
   display: "swap",
 });
 
@@ -43,7 +36,7 @@ export default function RootLayout({
   return (
     <html
       lang="ja"
-      className={`${notoSerifJp.variable} ${notoSansJp.variable} ${cormorant.variable}`}
+      className={`${notoSansJp.variable} ${sora.variable}`}
     >
       <body className="font-sans antialiased">
         <script

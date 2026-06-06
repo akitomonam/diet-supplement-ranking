@@ -1,6 +1,8 @@
 import type { Product } from "@/types/product";
 import RankBadge from "./RankBadge";
 import StarRating from "./StarRating";
+import ProductImage from "./ProductImage";
+import { buyLink } from "@/lib/links";
 
 type Props = {
   product: Product;
@@ -13,11 +15,19 @@ function formatPrice(price: number | null): string {
 
 export default function ProductDetail({ product }: Props) {
   const isTop3 = product.rank <= 3;
+  const link = buyLink(product);
 
   return (
     <article id={`product-${product.rank}`} className="card overflow-visible">
       <div className={`flex items-start gap-4 p-6 pb-4 ${isTop3 ? "bg-gradient-to-r from-cream to-transparent" : ""}`}>
         <RankBadge rank={product.rank} size={isTop3 ? "lg" : "sm"} />
+        <div className="shrink-0 overflow-hidden rounded-2xl bg-cloud">
+          <ProductImage
+            src={product.image}
+            alt={product.productName}
+            className={isTop3 ? "h-24 w-24" : "h-16 w-16"}
+          />
+        </div>
         <div className="flex-1">
           <span className="mb-1 inline-block rounded-full bg-sage/15 px-2.5 py-0.5 text-[11px] font-medium text-dark-green">
             {product.certification}
@@ -110,12 +120,12 @@ export default function ProductDetail({ product }: Props) {
           </p>
 
           <a
-            href={product.officialUrl}
+            href={link.url}
             target="_blank"
-            rel="noopener noreferrer"
+            rel={link.rel}
             className="cta-button block text-center"
           >
-            公式サイトで詳細を見る
+            {link.isRakuten ? "楽天で詳細・価格を見る" : "公式サイトで詳細を見る"}
           </a>
         </div>
       </div>

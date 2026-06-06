@@ -41,33 +41,48 @@ const guides = [
 
 export default function SelectionGuide() {
   return (
-    <section className="bg-warm-white py-16 md:py-24">
+    <section id="guide" className="scroll-mt-20 bg-cloud py-20 md:py-28">
       <div className="section-container">
         <ScrollFadeIn>
-          <h2 className="section-heading text-center">
-            失敗しないダイエットサプリの選び方
-          </h2>
-          <p className="mx-auto mb-12 max-w-lg text-center text-sm text-warm-gray">
-            購入前にチェックすべき4つのポイント
-          </p>
+          <div className="text-center">
+            <span className="eyebrow">How to choose</span>
+            <h2 className="section-heading mt-5">
+              失敗しないサプリの選び方
+            </h2>
+            <p className="mx-auto mt-3 max-w-lg text-sm text-ink-soft">
+              購入前にチェックすべき4つのポイント
+            </p>
+          </div>
         </ScrollFadeIn>
 
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {guides.map((g, i) => (
-            <ScrollFadeIn key={i} delay={i * 100}>
-              <div className="card group p-6 text-center">
-                <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-xl bg-sage/10 text-dark-green transition-colors group-hover:bg-sage/20">
-                  {g.icon}
+        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {guides.map((g, i) => {
+            const accent = i % 2 === 0;
+            return (
+              <ScrollFadeIn key={i} delay={i * 100}>
+                <div className="card group h-full p-7 text-center">
+                  <div
+                    className={`mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl transition-transform duration-300 group-hover:scale-105 ${
+                      accent
+                        ? "bg-coral-soft text-coral-deep"
+                        : "bg-mint-soft text-mint-deep"
+                    }`}
+                  >
+                    {g.icon}
+                  </div>
+                  <div className="mb-2 font-display text-xs font-bold tracking-widest text-ink-soft/60">
+                    0{i + 1}
+                  </div>
+                  <h3 className="mb-2 font-display text-lg font-bold text-ink">
+                    {g.title}
+                  </h3>
+                  <p className="text-sm leading-relaxed text-ink-soft">
+                    {g.description}
+                  </p>
                 </div>
-                <h3 className="mb-2 font-serif text-lg font-bold text-dark-green">
-                  {g.title}
-                </h3>
-                <p className="text-sm leading-relaxed text-warm-gray">
-                  {g.description}
-                </p>
-              </div>
-            </ScrollFadeIn>
-          ))}
+              </ScrollFadeIn>
+            );
+          })}
         </div>
       </div>
     </section>

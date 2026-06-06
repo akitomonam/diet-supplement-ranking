@@ -34,16 +34,19 @@ export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
-    <section className="bg-warm-white py-16 md:py-24">
+    <section id="faq" className="scroll-mt-20 py-20 md:py-28">
       <div className="section-container max-w-3xl">
         <ScrollFadeIn>
-          <h2 className="section-heading text-center">よくある質問</h2>
-          <p className="mx-auto mb-10 max-w-lg text-center text-sm text-warm-gray">
-            ダイエットサプリに関するよくある疑問にお答えします
-          </p>
+          <div className="text-center">
+            <span className="eyebrow">FAQ</span>
+            <h2 className="section-heading mt-5">よくあるご質問</h2>
+            <p className="mx-auto mt-3 max-w-lg text-sm text-ink-soft">
+              ダイエットサプリに関するよくある疑問にお答えします
+            </p>
+          </div>
         </ScrollFadeIn>
 
-        <div className="space-y-3">
+        <div className="mt-12 space-y-3">
           {faqData.map((item, i) => (
             <ScrollFadeIn key={i} delay={i * 80}>
               <div className="card">

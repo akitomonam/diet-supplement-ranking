@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build --webpack",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "fetch:images": "node scripts/fetch-rakuten-images.mjs"
   },
   "dependencies": {
     "next": "16.2.7",
